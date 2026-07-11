@@ -13,13 +13,12 @@ import Login from "./Pages/Login";
 import Register from "./Pages/Register";
 
 function App() {
-  // Mock logged-in user
+
   const [user, setUser] = useState({
     name: "Mo Saleem",
     email: "mo.saleem@example.com",
   });
 
-  // Mock initial bookings list
   const [bookings, setBookings] = useState([
     {
       id: "BK-8291",
@@ -34,7 +33,7 @@ function App() {
       },
       checkInDate: "2026-08-01",
       duration: 3,
-      totalPayable: 675, // (150 * 3) + 225 deposit
+      totalPayable: 675, 
       status: "Confirmed",
       bookingDate: "2026-07-11",
     }
